@@ -1,0 +1,12 @@
+name: Lockfile test - local composite action with its own dependency
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call local composite action
+        uses: ./.github/actions/wrapper
