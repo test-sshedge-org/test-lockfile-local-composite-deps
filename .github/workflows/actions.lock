@@ -2,7 +2,8 @@
 # Do not edit by hand; run `gh actions-lock` to update.
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
-workflows: {}
+workflows:
+    '.github/workflows/test.yml': []
 dependencies:
     'actions/checkout@v4.4.0':
         ref: 'v4.4.0'
