@@ -1,0 +1,10 @@
+name: Wrapper
+description: Local composite action that itself uses an external action (for lockfile local-action testing)
+runs:
+  using: composite
+  steps:
+    - name: Checkout inside the composite action
+      uses: actions/checkout@v4
+    - name: Say hello
+      shell: bash
+      run: echo "Hello from the wrapper composite action"
